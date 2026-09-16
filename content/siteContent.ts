@@ -1067,6 +1067,12 @@ export const siteContent = {
         label: "Email us",
         href: "mailto:brenda@exit18equipment.com",
       },
+      servicePrompt: {
+        question: "Have a question about service or repairs?",
+        supportingText:
+          "Submit a service request online and tell us what's going on.",
+        buttonLabel: "Submit a Service Request →",
+      },
     },
   },
 

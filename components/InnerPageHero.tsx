@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { StoreAwareLink } from "@/components/StoreComingSoonProvider";
 
 type Cta = { label: string; href: string };
@@ -9,6 +10,8 @@ export type InnerPageHeroProps = {
   primaryCta?: Cta;
   secondaryCta?: Cta;
   tertiaryCta?: Cta;
+  /** Optional content below the CTA row (e.g. Contact service panel). */
+  afterCtas?: ReactNode;
 };
 
 function HeroCta({ cta, primary }: { cta: Cta; primary: boolean }) {
@@ -41,6 +44,7 @@ export function InnerPageHero({
   primaryCta,
   secondaryCta,
   tertiaryCta,
+  afterCtas,
 }: InnerPageHeroProps) {
   return (
     <section
@@ -67,6 +71,7 @@ export function InnerPageHero({
             {tertiaryCta && <HeroCta cta={tertiaryCta} primary={false} />}
           </div>
         )}
+        {afterCtas}
       </div>
     </section>
   );
