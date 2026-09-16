@@ -1065,7 +1065,7 @@ export const siteContent = {
       primaryCta: { label: "Call (802) 802-2667", href: "tel:+18028022667" },
       secondaryCta: {
         label: "Email us",
-        href: "mailto:service@exit18equipment.com",
+        href: "mailto:brenda@exit18equipment.com",
       },
     },
   },
