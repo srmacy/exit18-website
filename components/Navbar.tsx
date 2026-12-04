@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { ChristmasLights } from "@/components/ChristmasLights";
 import {
   storeComingSoonPath,
   useStoreComingSoon,
@@ -17,7 +18,7 @@ export function Navbar() {
   return (
     <header className="fixed left-0 right-0 top-0 z-[100] border-b border-white/[0.08] bg-[rgba(14,26,15,0.92)] backdrop-blur-md">
       <nav
-        className="flex h-16 items-center justify-between px-4 md:px-10"
+        className="relative z-[2] flex h-16 items-center justify-between px-4 md:px-10"
         aria-label="Primary"
       >
         <Link
@@ -112,7 +113,7 @@ export function Navbar() {
 
       <div
         id="mobile-nav"
-        className={`border-t border-white/10 bg-[rgba(14,26,15,0.98)] px-4 py-3 lg:hidden ${open ? "block" : "hidden"}`}
+        className={`relative z-[2] border-t border-white/10 bg-[rgba(14,26,15,0.98)] px-4 py-3 lg:hidden ${open ? "block" : "hidden"}`}
       >
         <ul className="flex list-none flex-col gap-1">
           {navbar.links.map((link: NavLink) => {
@@ -158,6 +159,7 @@ export function Navbar() {
           })}
         </ul>
       </div>
+      <ChristmasLights />
     </header>
   );
 }

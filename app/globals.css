@@ -57,6 +57,45 @@ body {
   overflow-x: hidden;
 }
 
+/* Christmas 2026 header lights — temporary seasonal decoration */
+@keyframes christmas-lights-2026-twinkle {
+  0%,
+  100% {
+    opacity: 0.58;
+    filter: brightness(0.88);
+    box-shadow: 0 0 2px var(--xmas-glow, rgba(255, 255, 200, 0.35));
+  }
+  45% {
+    opacity: 1;
+    filter: brightness(1.2);
+    box-shadow:
+      0 0 4px var(--xmas-glow, rgba(255, 255, 200, 0.7)),
+      0 0 10px var(--xmas-glow, rgba(255, 255, 200, 0.35));
+  }
+  70% {
+    opacity: 0.78;
+    filter: brightness(0.98);
+    box-shadow: 0 0 3px var(--xmas-glow, rgba(255, 255, 200, 0.45));
+  }
+}
+
+.christmas-lights-2026-bulb {
+  animation-name: christmas-lights-2026-twinkle;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .christmas-lights-2026-bulb {
+    animation: none;
+    opacity: 1;
+    filter: brightness(1.08);
+    box-shadow:
+      0 0 3px var(--xmas-glow, rgba(255, 255, 200, 0.55)),
+      0 0 8px var(--xmas-glow, rgba(255, 255, 200, 0.28));
+  }
+}
+
 /* Store /store hero photo — subtle drift; disable when user prefers reduced motion */
 @keyframes store-hero-drift {
   0% {
