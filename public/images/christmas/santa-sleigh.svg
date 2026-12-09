@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 160" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="sleighBody" x1="300" y1="70" x2="300" y2="130" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c62828"/>
+      <stop offset="1" stop-color="#8b1515"/>
+    </linearGradient>
+    <linearGradient id="sackGrad" x1="420" y1="55" x2="460" y2="110" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2e7d32"/>
+      <stop offset="1" stop-color="#1b5e20"/>
+    </linearGradient>
+    <linearGradient id="goldTrim" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#f5d76e"/>
+      <stop offset="1" stop-color="#c9a227"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Reins (behind reindeer / sleigh) -->
+  <path d="M95 78 C130 70, 170 72, 210 78 C250 84, 290 86, 330 82" stroke="#5d4037" stroke-width="1.6" stroke-linecap="round" fill="none" opacity="0.85"/>
+  <path d="M95 84 C135 78, 175 80, 215 86 C255 92, 295 94, 335 88" stroke="#5d4037" stroke-width="1.4" stroke-linecap="round" fill="none" opacity="0.7"/>
+  <path d="M55 76 C90 68, 140 70, 190 76" stroke="#5d4037" stroke-width="1.3" stroke-linecap="round" fill="none" opacity="0.75"/>
+
+  <!-- ========== REINDEER 1 (lead, Rudolph) ========== -->
+  <g transform="translate(8, 42)">
+    <!-- Legs -->
+    <path d="M38 58 L34 78 M48 58 L52 78 M58 56 L56 76 M68 56 L72 76" stroke="#5d4037" stroke-width="3.2" stroke-linecap="round"/>
+    <!-- Hooves -->
+    <ellipse cx="34" cy="79" rx="3.5" ry="2" fill="#3e2723"/>
+    <ellipse cx="52" cy="79" rx="3.5" ry="2" fill="#3e2723"/>
+    <ellipse cx="56" cy="77" rx="3.5" ry="2" fill="#3e2723"/>
+    <ellipse cx="72" cy="77" rx="3.5" ry="2" fill="#3e2723"/>
+    <!-- Body -->
+    <ellipse cx="52" cy="48" rx="28" ry="16" fill="#8d6e4a"/>
+    <ellipse cx="52" cy="50" rx="22" ry="10" fill="#a1886a" opacity="0.45"/>
+    <!-- Neck + head -->
+    <ellipse cx="82" cy="38" rx="10" ry="12" fill="#8d6e4a"/>
+    <ellipse cx="94" cy="32" rx="14" ry="10" fill="#8d6e4a"/>
+    <!-- Snout -->
+    <ellipse cx="106" cy="34" rx="7" ry="5.5" fill="#a1886a"/>
+    <!-- Red nose -->
+    <circle cx="112" cy="34" r="4.2" fill="#e53935"/>
+    <circle cx="113.2" cy="32.8" r="1.4" fill="#ffcdd2" opacity="0.7"/>
+    <!-- Eye -->
+    <circle cx="98" cy="29" r="2.2" fill="#2c1810"/>
+    <circle cx="98.6" cy="28.4" r="0.7" fill="#fff"/>
+    <!-- Ear -->
+    <ellipse cx="86" cy="24" rx="4" ry="6" fill="#6d4c41" transform="rotate(-20 86 24)"/>
+    <!-- Antlers -->
+    <path d="M88 18 Q84 4 78 2 M88 18 Q92 6 98 4 M84 10 Q78 8 76 12 M94 12 Q100 8 102 12" stroke="#5d4037" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+    <!-- Tail -->
+    <ellipse cx="24" cy="42" rx="5" ry="4" fill="#6d4c41"/>
+    <!-- Harness -->
+    <rect x="42" y="40" width="20" height="4" rx="1.5" fill="#c62828"/>
+    <circle cx="52" cy="42" r="3" fill="#f5d76e"/>
+    <circle cx="52" cy="42" r="1.5" fill="#c9a227"/>
+  </g>
+
+  <!-- ========== REINDEER 2 ========== -->
+  <g transform="translate(78, 48)">
+    <path d="M38 58 L34 78 M48 58 L52 78 M58 56 L56 76 M68 56 L72 76" stroke="#5d4037" stroke-width="3.2" stroke-linecap="round"/>
+    <ellipse cx="34" cy="79" rx="3.5" ry="2" fill="#3e2723"/>
+    <ellipse cx="52" cy="79" rx="3.5" ry="2" fill="#3e2723"/>
+    <ellipse cx="56" cy="77" rx="3.5" ry="2" fill="#3e2723"/>
+    <ellipse cx="72" cy="77" rx="3.5" ry="2" fill="#3e2723"/>
+    <ellipse cx="52" cy="48" rx="28" ry="16" fill="#7a5c3e"/>
+    <ellipse cx="52" cy="50" rx="22" ry="10" fill="#9a7b55" opacity="0.4"/>
+    <ellipse cx="82" cy="38" rx="10" ry="12" fill="#7a5c3e"/>
+    <ellipse cx="94" cy="32" rx="14" ry="10" fill="#7a5c3e"/>
+    <ellipse cx="106" cy="34" rx="7" ry="5.5" fill="#9a7b55"/>
+    <ellipse cx="111" cy="34" rx="3.5" ry="3" fill="#5d4037"/>
+    <circle cx="98" cy="29" r="2.2" fill="#2c1810"/>
+    <circle cx="98.6" cy="28.4" r="0.7" fill="#fff"/>
+    <ellipse cx="86" cy="24" rx="4" ry="6" fill="#5d4037" transform="rotate(-20 86 24)"/>
+    <path d="M88 18 Q84 4 78 2 M88 18 Q92 6 98 4 M84 10 Q78 8 76 12 M94 12 Q100 8 102 12" stroke="#5d4037" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+    <ellipse cx="24" cy="42" rx="5" ry="4" fill="#5d4037"/>
+    <rect x="42" y="40" width="20" height="4" rx="1.5" fill="#c62828"/>
+    <circle cx="52" cy="42" r="3" fill="#f5d76e"/>
+  </g>
+
+  <!-- ========== REINDEER 3 (near sleigh) ========== -->
+  <g transform="translate(148, 44)">
+    <path d="M38 58 L34 78 M48 58 L52 78 M58 56 L56 76 M68 56 L72 76" stroke="#5d4037" stroke-width="3.2" stroke-linecap="round"/>
+    <ellipse cx="34" cy="79" rx="3.5" ry="2" fill="#3e2723"/>
+    <ellipse cx="52" cy="79" rx="3.5" ry="2" fill="#3e2723"/>
+    <ellipse cx="56" cy="77" rx="3.5" ry="2" fill="#3e2723"/>
+    <ellipse cx="72" cy="77" rx="3.5" ry="2" fill="#3e2723"/>
+    <ellipse cx="52" cy="48" rx="28" ry="16" fill="#8d6e4a"/>
+    <ellipse cx="52" cy="50" rx="22" ry="10" fill="#a1886a" opacity="0.45"/>
+    <ellipse cx="82" cy="38" rx="10" ry="12" fill="#8d6e4a"/>
+    <ellipse cx="94" cy="32" rx="14" ry="10" fill="#8d6e4a"/>
+    <ellipse cx="106" cy="34" rx="7" ry="5.5" fill="#a1886a"/>
+    <ellipse cx="111" cy="34" rx="3.5" ry="3" fill="#5d4037"/>
+    <circle cx="98" cy="29" r="2.2" fill="#2c1810"/>
+    <circle cx="98.6" cy="28.4" r="0.7" fill="#fff"/>
+    <ellipse cx="86" cy="24" rx="4" ry="6" fill="#6d4c41" transform="rotate(-20 86 24)"/>
+    <path d="M88 18 Q84 4 78 2 M88 18 Q92 6 98 4 M84 10 Q78 8 76 12 M94 12 Q100 8 102 12" stroke="#5d4037" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+    <ellipse cx="24" cy="42" rx="5" ry="4" fill="#6d4c41"/>
+    <rect x="42" y="40" width="20" height="4" rx="1.5" fill="#c62828"/>
+    <circle cx="52" cy="42" r="3" fill="#f5d76e"/>
+  </g>
+
+  <!-- ========== SLEIGH ========== -->
+  <g transform="translate(250, 35)">
+    <!-- Runners -->
+    <path d="M20 95 Q10 95 8 88 L12 88 Q18 102 50 102 L200 102 Q230 102 238 88 L242 88 Q240 95 230 95 Z" fill="#5d4037"/>
+    <path d="M18 88 L22 102 M232 88 L228 102" stroke="#4e342e" stroke-width="3" stroke-linecap="round"/>
+    <!-- Sleigh body -->
+    <path d="M30 88 L30 55 Q30 40 55 38 L175 38 Q210 38 220 55 L225 88 Z" fill="url(#sleighBody)"/>
+    <!-- Gold trim top -->
+    <path d="M32 55 Q32 44 55 42 L175 42 Q205 42 215 55" stroke="url(#goldTrim)" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <!-- Side panel curve -->
+    <path d="M40 88 L40 58 Q40 48 58 46 L160 46 Q190 46 200 58 L205 88" stroke="#9a1b1b" stroke-width="1.5" fill="none" opacity="0.5"/>
+    <!-- Gold side flourish -->
+    <path d="M70 68 Q100 58 130 68 Q100 78 70 68" fill="#f5d76e" opacity="0.55"/>
+    <circle cx="100" cy="68" r="4" fill="#c9a227"/>
+    <!-- Front curl -->
+    <path d="M220 55 Q245 40 248 58 Q246 72 225 70" fill="#c62828" stroke="#f5d76e" stroke-width="2"/>
+    <circle cx="246" cy="56" r="3" fill="#f5d76e"/>
+
+    <!-- Sack of presents -->
+    <ellipse cx="185" cy="58" rx="28" ry="22" fill="url(#sackGrad)"/>
+    <path d="M165 48 Q185 38 205 48" stroke="#1b5e20" stroke-width="3" fill="none"/>
+    <ellipse cx="185" cy="42" rx="12" ry="6" fill="#388e3c"/>
+    <!-- Gift peeking out -->
+    <rect x="175" y="32" width="14" height="12" rx="1" fill="#c62828"/>
+    <path d="M182 32 V44 M175 38 H189" stroke="#f5d76e" stroke-width="1.5"/>
+    <rect x="192" y="36" width="10" height="8" rx="1" fill="#1565c0"/>
+    <path d="M197 36 V44 M192 40 H202" stroke="#fff" stroke-width="1"/>
+
+    <!-- ========== SANTA ========== -->
+    <g transform="translate(85, 8)">
+      <!-- Legs / boots in sleigh -->
+      <ellipse cx="55" cy="72" rx="18" ry="8" fill="#1a1a1a"/>
+      <!-- Body / coat -->
+      <ellipse cx="42" cy="52" rx="26" ry="22" fill="#c62828"/>
+      <!-- White fur trim -->
+      <ellipse cx="42" cy="70" rx="24" ry="6" fill="#f5f5f5"/>
+      <ellipse cx="42" cy="36" rx="20" ry="5" fill="#f5f5f5"/>
+      <!-- Belt -->
+      <rect x="22" y="52" width="40" height="7" rx="1" fill="#1a1a1a"/>
+      <rect x="38" y="51" width="10" height="9" rx="1" fill="#f5d76e"/>
+      <!-- Arms -->
+      <ellipse cx="18" cy="50" rx="10" ry="7" fill="#c62828" transform="rotate(-25 18 50)"/>
+      <ellipse cx="68" cy="48" rx="11" ry="7" fill="#c62828" transform="rotate(15 68 48)"/>
+      <!-- Mitten holding reins -->
+      <ellipse cx="8" cy="48" rx="6" ry="5" fill="#c62828"/>
+      <rect x="5" y="45" width="6" height="3" rx="1" fill="#f5f5f5"/>
+      <!-- Head -->
+      <circle cx="42" cy="22" r="16" fill="#f5c9a8"/>
+      <!-- Beard -->
+      <path d="M28 24 Q30 48 42 52 Q54 48 56 24 Q50 34 42 36 Q34 34 28 24" fill="#fafafa"/>
+      <path d="M32 28 Q42 40 52 28" fill="none" stroke="#e8e8e8" stroke-width="1"/>
+      <!-- Mustache -->
+      <path d="M34 28 Q42 34 50 28" fill="#fafafa" stroke="#e0e0e0" stroke-width="0.5"/>
+      <!-- Eyes -->
+      <circle cx="36" cy="20" r="1.8" fill="#2c1810"/>
+      <circle cx="48" cy="20" r="1.8" fill="#2c1810"/>
+      <circle cx="36.5" cy="19.5" r="0.5" fill="#fff"/>
+      <circle cx="48.5" cy="19.5" r="0.5" fill="#fff"/>
+      <!-- Nose -->
+      <ellipse cx="42" cy="25" rx="3" ry="2.5" fill="#e89a7a"/>
+      <!-- Cheeks -->
+      <circle cx="32" cy="26" r="3" fill="#f0a090" opacity="0.5"/>
+      <circle cx="52" cy="26" r="3" fill="#f0a090" opacity="0.5"/>
+      <!-- Hat -->
+      <path d="M26 14 Q28 0 42 0 Q56 0 58 14 Z" fill="#c62828"/>
+      <ellipse cx="42" cy="14" rx="18" ry="5" fill="#f5f5f5"/>
+      <circle cx="58" cy="2" r="5" fill="#fafafa"/>
+      <!-- Eyebrows -->
+      <path d="M32 16 Q36 14 40 16" stroke="#fafafa" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      <path d="M44 16 Q48 14 52 16" stroke="#fafafa" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

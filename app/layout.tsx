@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Barlow, Barlow_Condensed, Caveat } from "next/font/google";
 import "./globals.css";
+import { ChristmasHolidayPopup } from "@/components/ChristmasHolidayPopup";
 import { InventoryClosureModal } from "@/components/InventoryClosureModal";
 import { StoreComingSoonProvider } from "@/components/StoreComingSoonProvider";
 import { siteContent } from "@/content/siteContent";
@@ -76,6 +77,7 @@ export default function RootLayout({
       <body className="min-h-full font-sans">
         <StoreComingSoonProvider>{children}</StoreComingSoonProvider>
         <InventoryClosureModal />
+        <ChristmasHolidayPopup />
       </body>
     </html>
   );

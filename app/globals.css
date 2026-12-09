@@ -505,3 +505,151 @@ body {
   outline: 3px solid rgb(var(--dealer-accent-rgb) / 0.28);
   outline-offset: 3px;
 }
+
+/* Christmas 2026 holiday hours — Santa flyover + modal (temporary) */
+@keyframes christmas-holiday-2026-fly {
+  0% {
+    transform: translate3d(-45vw, 18vh, 0) rotate(-3deg);
+    opacity: 0;
+  }
+  8% {
+    opacity: 1;
+  }
+  50% {
+    transform: translate3d(12vw, 6vh, 0) rotate(-0.5deg);
+  }
+  100% {
+    transform: translate3d(105vw, -8vh, 0) rotate(2deg);
+    opacity: 1;
+  }
+}
+
+@keyframes christmas-holiday-2026-bob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes christmas-holiday-2026-sparkle {
+  0% {
+    opacity: 0;
+    transform: scale(0.4) translateY(0);
+  }
+  35% {
+    opacity: 0.95;
+    transform: scale(1) translateY(-4px);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.2) translateY(8px);
+  }
+}
+
+@keyframes christmas-holiday-2026-backdrop-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes christmas-holiday-2026-modal-in {
+  from {
+    opacity: 0;
+    transform: scale(0.94) translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.christmas-holiday-2026-sleigh-wrap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  will-change: transform, opacity;
+  animation: christmas-holiday-2026-fly 1.8s cubic-bezier(0.33, 0.1, 0.25, 1)
+    forwards;
+}
+
+.christmas-holiday-2026-sleigh-bob {
+  position: relative;
+  animation: christmas-holiday-2026-bob 0.55s ease-in-out infinite;
+}
+
+.christmas-holiday-2026-sparkle {
+  position: absolute;
+  z-index: 0;
+  border-radius: 9999px;
+  background: radial-gradient(
+    circle,
+    #fff9e6 0%,
+    #f5d76e 45%,
+    rgba(255, 255, 255, 0) 70%
+  );
+  pointer-events: none;
+  animation: christmas-holiday-2026-sparkle 0.7s ease-out infinite;
+}
+
+.christmas-holiday-2026-sleigh-img {
+  position: relative;
+  z-index: 1;
+  filter: drop-shadow(0 6px 12px rgba(14, 26, 15, 0.22));
+}
+
+.christmas-holiday-2026-dialog-layer--entering .christmas-holiday-2026-backdrop,
+.christmas-holiday-2026-dialog-layer .christmas-holiday-2026-backdrop {
+  animation: christmas-holiday-2026-backdrop-in 0.45s ease-out both;
+}
+
+.christmas-holiday-2026-dialog-layer--entering .christmas-holiday-2026-modal,
+.christmas-holiday-2026-dialog-layer .christmas-holiday-2026-modal {
+  animation: christmas-holiday-2026-modal-in 0.5s cubic-bezier(0.22, 1, 0.36, 1)
+    both;
+}
+
+@media (max-width: 639px) {
+  .christmas-holiday-2026-sleigh-img {
+    width: min(78vw, 280px) !important;
+  }
+
+  @keyframes christmas-holiday-2026-fly {
+    0% {
+      transform: translate3d(-55vw, 22vh, 0) rotate(-3deg);
+      opacity: 0;
+    }
+    8% {
+      opacity: 1;
+    }
+    50% {
+      transform: translate3d(5vw, 10vh, 0) rotate(-0.5deg);
+    }
+    100% {
+      transform: translate3d(110vw, -4vh, 0) rotate(2deg);
+      opacity: 1;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .christmas-holiday-2026-sleigh-wrap,
+  .christmas-holiday-2026-sleigh-bob,
+  .christmas-holiday-2026-sparkle {
+    animation: none !important;
+  }
+
+  .christmas-holiday-2026-dialog-layer--entering .christmas-holiday-2026-backdrop,
+  .christmas-holiday-2026-dialog-layer .christmas-holiday-2026-backdrop,
+  .christmas-holiday-2026-dialog-layer--entering .christmas-holiday-2026-modal,
+  .christmas-holiday-2026-dialog-layer .christmas-holiday-2026-modal {
+    animation: none !important;
+    opacity: 1;
+    transform: none;
+  }
+}
